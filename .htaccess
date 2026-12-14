@@ -2,3 +2,6 @@
 # HTID:18294570: DO NOT REMOVE OR MODIFY THIS LINE AND THE LINES BELOW
 php_value display_errors 1
 # DO NOT REMOVE OR MODIFY THIS LINE AND THE LINES ABOVE HTID:18294570:
+
+# Use the static homepage first (an old index.php also exists on the server)
+DirectoryIndex index.html index.php
