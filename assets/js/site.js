@@ -2,9 +2,8 @@
   "use strict";
 
   /* ---------- Settings ---------- */
-  // Nomor tujuan form WhatsApp (format internasional tanpa "+").
-  // Catatan: ini nomor dari script lama; nomor yang tampil di halaman adalah +62 838 7378 7974.
-  var WHATSAPP_NUMBER = "6287821875990";
+  // Nomor tujuan form WhatsApp (format internasional tanpa "+"), sama dengan +62 838 7378 7974.
+  var WHATSAPP_NUMBER = "6283873787974";
 
   /* ---------- Year ---------- */
   var year = document.getElementById("year");
